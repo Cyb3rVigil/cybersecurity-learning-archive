@@ -1,0 +1,14 @@
+id,title,markdown_file,word_file,evidence_type
+01,"Cybersecurity Lab Learning Workflow",writeups/01-cybersecurity-lab-learning-workflow.md,writeups/01-cybersecurity-lab-learning-workflow.docx,TryHackMe completed-room listing snapshot
+02,"Careers in Cybersecurity: Roles, Skills, and Evidence",writeups/02-careers-in-cybersecurity.md,writeups/02-careers-in-cybersecurity.docx,TryHackMe completed-room listing snapshot
+03,"The CIA Triad: Confidentiality, Integrity, and Availability",writeups/03-the-cia-triad.md,writeups/03-the-cia-triad.docx,TryHackMe completed-room listing snapshot
+04,"The OSI Model: Understanding the Seven Layers",writeups/04-osi-model-seven-layers.md,writeups/04-osi-model-seven-layers.docx,TryHackMe completed-room listing snapshot
+05,"Network Packets and Ethernet Frames",writeups/05-network-packets-and-ethernet-frames.md,writeups/05-network-packets-and-ethernet-frames.docx,TryHackMe completed-room listing snapshot
+06,"Local Area Network (LAN) Fundamentals",writeups/06-local-area-network-fundamentals.md,writeups/06-local-area-network-fundamentals.docx,TryHackMe completed-room listing snapshot
+07,"DNS in Detail: Resolution, Records, and Security",writeups/07-dns-resolution-and-security.md,writeups/07-dns-resolution-and-security.docx,TryHackMe completed-room listing snapshot
+08,"HTTP in Detail: Requests, Responses, and Web Security",writeups/08-http-request-response-fundamentals.md,writeups/08-http-request-response-fundamentals.docx,TryHackMe completed-room listing snapshot
+09,"Nmap: Network Discovery and Service Enumeration",writeups/09-nmap-network-discovery-and-service-enumeration.md,writeups/09-nmap-network-discovery-and-service-enumeration.docx,TryHackMe completed-room listing snapshot
+10,"Hydra: Credential-Auditing Concepts and Defenses",writeups/10-hydra-credential-auditing-and-defenses.md,writeups/10-hydra-credential-auditing-and-defenses.docx,TryHackMe completed-room listing snapshot
+11,"Wireless LAN Security Fundamentals",writeups/11-wireless-lan-security-fundamentals.md,writeups/11-wireless-lan-security-fundamentals.docx,TryHackMe completed-room listing snapshot
+12,"AI Models and Data: Core Concepts and Security Risks",writeups/12-ai-models-data-and-risk.md,writeups/12-ai-models-data-and-risk.docx,TryHackMe completed-room listing snapshot
+13,"OWASP Broken Access Control: Concepts, Testing, and Mitigation",writeups/13-owasp-broken-access-control.md,writeups/13-owasp-broken-access-control.docx,LinkedIn topic reference
