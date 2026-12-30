@@ -58,4 +58,4 @@ The [`writeups/`](writeups/README.md) directory contains 13 topic-based study no
 
 ## GitHub upload instructions
 
-See the [step-by-step repository upload guide](GITHUB-REPOSITORY-UPLOAD-GUIDE.md) in Markdown or download the [Word version](GITHUB-REPOSITORY-UPLOAD-GUIDE.docx).
+See the [step-by-step repository upload guide](GITHUB-REPOSITORY-UPLOAD-GUIDE.md) for a safe, repeatable way to add new notes and evidence.
