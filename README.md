@@ -4,7 +4,7 @@ A curated archive of historical cybersecurity learning evidence, TryHackMe profi
 
 **Owner:** [Cyb3rVigil](https://github.com/Cyb3rVigil) · **Focus:** Cybersecurity, networking, web security, reconnaissance, and authorized lab learning.
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?logo=tryhackme)](https://tryhackme.com/p/Cyb3rV1gil) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cyb3rvigil/) [![GitHub](https://img.shields.io/badge/GitHub-Cyb3rVigil-181717?logo=github)](https://github.com/Cyb3rVigil)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?logo=tryhackme)](https://tryhackme.com/p/Cyb3rV1gil) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cyb3rv1gil/) [![GitHub](https://img.shields.io/badge/GitHub-Cyb3rVigil-181717?logo=github)](https://github.com/Cyb3rVigil)
 
 ## Repository contents
 
